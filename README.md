@@ -1,2 +1,2 @@
-# Linguagem_De_Programacao
+# LinguagemDe Programacao
 Faculdade - Exercicios desenvolvidos com o professor Enildo  
